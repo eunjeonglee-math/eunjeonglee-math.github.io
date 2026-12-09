@@ -16,6 +16,7 @@ window.ACTIVITY_DATA = {
       ],
       open: true
       },
+    {
       label: "2026",
       items: [
         {
