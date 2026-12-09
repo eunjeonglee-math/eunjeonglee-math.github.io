@@ -24,6 +24,18 @@ window.PHOTO_DATA = {
       year: 2026,
       country: "south-korea",
       people: ["eunjeong-lee", "inseo-kim", "jaeha-kyung", "seonghyeon-hwang", "jeongyun-yang"],
+      title: "Cluster algebra school",
+      url: "https://ccg.ibs.re.kr/event/cluster-algebra-school/",
+      details: "October 22–24 · IBS Center for Complex Geometry, Daejeon",
+      images: [
+        { src: "2026-group-photo_Cluster-Algebra-School-scaled.jpg", alt: "Group photo at cluster algebra school", width: 1280, height: 399 },
+      ],
+    },
+    
+    {
+      year: 2026,
+      country: "south-korea",
+      people: ["eunjeong-lee", "inseo-kim", "jaeha-kyung", "seonghyeon-hwang", "jeongyun-yang"],
       title: "Topology and Geometry of Torus actions and related Combinatorics(TGTC) 2026 in Cheongju",
       url: "https://sites.google.com/view/tgtc2026cbnu/home",
       details: "September 3–4 · Chungbuk National University, Cheongju",
