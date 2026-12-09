@@ -28,7 +28,7 @@ window.PHOTO_DATA = {
       url: "https://ccg.ibs.re.kr/event/cluster-algebra-school/",
       details: "October 22–24 · IBS Center for Complex Geometry, Daejeon",
       images: [
-        { src: "2026-group-photo_Cluster-Algebra-School-scaled.jpg", alt: "Group photo at cluster algebra school", width: 1280, height: 399 },
+        { src: "assets/images/2026-group-photo_Cluster-Algebra-School-scaled.jpg", alt: "Group photo at cluster algebra school", width: 1280, height: 399 },
       ],
     },
     
