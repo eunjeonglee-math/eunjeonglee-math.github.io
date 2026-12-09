@@ -6,8 +6,23 @@ window.ACTIVITY_DATA = {
   lastUpdated: "October 16, 2026",
   presentations: [
     {
+      label: "2027",
+      items: [
+        {
+          title: "10th East Asian Conference on Algebraic Topology",
+          url: "https://sites.google.com/view/eacat-webpage/home",
+          details: " · Nishijin Plaza, Fukuoka, Japan · May 24–28."
+        },
+      ],
+      open: true
+      },
       label: "2026",
       items: [
+        {
+          title: "TGTC 2026 in Osaka",
+          url: "https://sites.google.com/view/tgtc2026osaka/",
+          details: " · Osaka Metropolitan University, Osaka, Japan · December 21–22."
+        },
         {
           title: "Cluster algebra school",
           url: "https://ccg.ibs.re.kr/event/cluster-algebra-school/",
