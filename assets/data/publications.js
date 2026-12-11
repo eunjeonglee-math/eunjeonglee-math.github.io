@@ -36,6 +36,14 @@ window.PUBLICATION_DATA = {
   works: [
     {
       category: "submitted",
+      title: "Tangent spaces of smooth Schubert varieties",
+      url: "https://arxiv.org/abs/2612.16949",
+      authors: ["jaehyun-hong", "donggun-lee"],
+      arxiv: "2612.16949",
+      status: "Submitted.",
+    },
+    {
+      category: "submitted",
       title: "Cluster-theoretic Newton–Okounkov polytopes of flag varieties of types A4 and B2",
       titleHtml: "Cluster-theoretic Newton–Okounkov polytopes of flag varieties of types <em>A</em><sub>4</sub> and <em>B</em><sub>2</sub>",
       url: "https://arxiv.org/abs/2611.13385",
