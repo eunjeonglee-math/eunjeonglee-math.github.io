@@ -4,6 +4,7 @@ window.PUBLICATION_DATA = {
   lastUpdated: "September 17, 2026",
 
   coauthors: {
+    "inseo-kim": { name: "Inseo Kim" },
     "junho-jeong": { name: "Junho Jeong" },
     "jang-soo-kim": { name: "Jang Soo Kim", homepage: "https://jangsookim.github.io/" },
     "jaehyun-hong": { name: "Jaehyun Hong", homepage: "https://sites.google.com/view/jhhong/" },
@@ -34,6 +35,15 @@ window.PUBLICATION_DATA = {
   },
 
   works: [
+    {
+      category: "submitted",
+      title: "Smooth toric Schubert varieties in partial flag varieties of type A",
+      titleHtml: "Smooth toric Schubert varieties in partial flag varieties of type <em>A</em>",
+      url: "https://arxiv.org/abs/2612.30259",
+      authors: ["inseo-kim"],
+      arxiv: "2612.30259",
+      status: "Submitted.",
+    },
     {
       category: "submitted",
       title: "Tangent spaces of smooth Schubert varieties",
